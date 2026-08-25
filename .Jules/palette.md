@@ -1,0 +1,3 @@
+## 2025-02-18 - Convert interactive visual cues into semantic interactive elements
+**Learning:** This app used `<div>` elements for visual cues that trigger JavaScript scrolling interactions (e.g. `back-to-top` and `floating-button` indicating scroll down). Divs lack built-in focusability, keyboard events (Enter/Space), and screen reader roles, meaning keyboard and screen reader users missed out entirely on these helpful UX elements.
+**Action:** When creating scrolling shortcuts or returning to the top, use native `<button>` or anchor `<a>` tags with `aria-label` attributes to ensure everyone can navigate the page smoothly, and consider adding Bootstrap utilities like `border-0` to maintain visual aesthetics when converting from divs.
