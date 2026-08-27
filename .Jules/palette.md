@@ -1,0 +1,3 @@
+## 2024-11-20 - Adding ARIA labels to Icon-only buttons
+**Learning:** Found several interactive UI components (like the "back to top" widget and mobile menu hamburger toggle) that were missing accessible labels. Icon-only interactive elements without descriptive text are difficult for screen reader users to understand. The "back to top" element was also a standard `div` acting as a button.
+**Action:** Always ensure icon-only buttons have descriptive `aria-label` attributes. Convert interactive `div` or `span` elements into semantic `<button>` elements to inherit proper keyboard focus behavior out of the box.
