@@ -1,0 +1,3 @@
+## 2025-02-18 - Semantic Tags and ARIA Labels for Icon-Only Buttons
+**Learning:** I found that floating "Back to Top" buttons and mobile navigation togglers were implemented without any accessible labels (and sometimes as `<div>`s instead of `<button>`s). Without labels, screen readers announce these buttons inconsistently or unintelligibly (e.g. just reading the font icon characters).
+**Action:** Always ensure icon-only interactive elements use semantic `<button>` tags (or `<a>` with a role) and have an `aria-label` attribute (e.g. `aria-label="Scroll to top"` or `aria-label="Toggle navigation"`). Add a reset class like `.border-0` in Bootstrap when changing `<div>` to `<button>` to maintain visual consistency.
