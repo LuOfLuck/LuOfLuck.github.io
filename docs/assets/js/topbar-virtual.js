@@ -39,11 +39,14 @@ $(function() {
     }
   });
   
-  backTop.click(function() {
-    $('html').animate({
-      scrollTop: 0
-    }, 1000);
-    return false;
+  backTop.on('click keypress', function(e) {
+    if (e.type === 'click' || e.which === 13 || e.which === 32) {
+      if (e.type === 'keypress') e.preventDefault();
+      $('html').animate({
+        scrollTop: 0
+      }, 1000);
+      return false;
+    }
   });
   
   $.fn.toggleSelected = function(options) {
